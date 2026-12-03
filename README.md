@@ -21,10 +21,11 @@ Three small components that show how I write **clean code**, **semantic HTML**, 
 ## Try it
 
 Open `index.html` in a browser and use only your keyboard: `Tab`, `Shift+Tab`, `Enter`, `Space`, arrow keys and `Esc`. Then try it with a screen reader such as NVDA or VoiceOver.
-`https://obisoftware.github.io/accessible-ui-demo`
-
-Live demo (after enabling GitHub Pages): | [obisoftware.github.io/accessible-ui-demo](Live Demo) | josephanayo@gmail.com
-
+<br><br>
+Live demo (after enabling GitHub Pages):  |  [Try Live Demo ](obisoftware.github.io/accessible-ui-demo)  | [ Check Source Code](github.com/obisoftware/accessible-ui-demo)
+<br><br>
+Live demo (after enabling GitHub Pages):  |  [Try Live Demo ](obisoftware.github.io/accessible-ui-demo)  | [ Check Source Code](github.com/obisoftware/accessible-ui-demo)
+<br><br>
 ## Author
 
 Joseph Anayo Obinna | [github.com/obisoftware](https://github.com/obisoftware) | josephanayo@gmail.com
