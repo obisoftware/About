@@ -23,7 +23,7 @@ Three small components that show how I write **clean code**, **semantic HTML**, 
 Open `index.html` in a browser and use only your keyboard: `Tab`, `Shift+Tab`, `Enter`, `Space`, arrow keys and `Esc`. Then try it with a screen reader such as NVDA or VoiceOver.
 `https://obisoftware.github.io/accessible-ui-demo`
 
-Live demo (after enabling GitHub Pages): `https://obisoftware.github.io/accessible-ui-demo/`
+Live demo (after enabling GitHub Pages): `[https://obisoftware.github.io/accessible-ui-demo/]`
 
 ## Author
 
